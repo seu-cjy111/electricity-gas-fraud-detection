@@ -7,6 +7,7 @@ The original data come from the [Zindi Fraud Detection in Electricity and Gas Co
 ## Download the dataset after data cleaning and feature engineering
 
 We have performed data preprocessing, including feature engineering and data cleaning. You can download the preprocessed dataset at the link below:   https://github.com/seu-cjy111/electricity-gas-fraud-detection/releases/tag/v275-reproduction-1
+For the four-classifier benchmark experiments, use `v275_engineered_260.csv` with the corresponding labels in `y.csv` or `y.xlsx`, aligned by `client_id`. The 1,636-feature `X.xlsx` includes supervised model-derived representations and is provided for reproducing the v275 pipeline; it should not be randomly re-split for independent classifier evaluation.
 
 | Asset | Contents |
 |---|---|
