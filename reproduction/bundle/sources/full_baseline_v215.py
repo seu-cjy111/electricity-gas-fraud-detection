@@ -1,0 +1,14 @@
+"""Reconstruct remaining original174 coefficient in the frozen215 full predictions."""
+from pathlib import Path
+import sys
+BASE=Path(__file__).resolve().parent;sys.path.insert(0,str(BASE/'.packages'))
+import numpy as np,pandas as pd
+from v18_support import read_json,digest
+from cached_reliability_v177 import support
+from cached_dart_reliability_v180 import gate
+from cached_interval_support_v200 import quality
+def data():
+    ids=pd.read_csv(BASE/'SampleSubmission.csv').client_id;source=BASE/'outputs/submission_v215/submission_v215.csv';assert digest(source)=='61cf4c5d6df32995f5025679c9962be71ef182552f741f55b0f70a8c71179eea';baseline=pd.read_csv(source,float_precision='round_trip').set_index('client_id').loc[ids,'target'].to_numpy();cfg196=read_json('outputs/submission_v196/candidate_configuration.json')['base193_configuration'];fpath=BASE/'outputs/v174_cross_fuel/features.pkl';assert digest(fpath)==cfg196['feature_sha256'];f=pd.read_pickle(fpath).loc[ids];u=support(f,cfg196['monthly_shape']);d=gate(f,cfg196['dart_shape']);cfg200=read_json('outputs/submission_v200/candidate_configuration.json');q=quality(pd.read_pickle(BASE/'outputs/v199_interval_features/features.pkl').loc[ids],cfg200['selected']['rule']);cfg204=read_json('outputs/submission_v204/candidate_configuration.json');effective=.3*u*(1-.05*d)*(1-cfg200['selected']['weight']*q)*(1-cfg204['selected']['weight']);oldpath=BASE/'outputs/submission_v175/joint_monthly_forecasts.csv';assert digest(oldpath)=='c139489af237c63744fca473868807239c82979917d8297c0b39b4cc49f51fe5';old=pd.read_csv(oldpath,float_precision='round_trip').set_index('client_id').loc[ids,'prediction'].rank(pct=True).to_numpy();ranks=[];refs=[]
+    for version,folder in [(206,'submission_v212'),(207,'submission_v207'),(210,'submission_v210')]:
+        ref=read_json(BASE/'outputs'/folder/'candidate_verification.json')['full_model']['customer_forecasts'];assert digest(ref['path'])==ref['sha256'];frame=pd.read_csv(ref['path'],float_precision='round_trip').set_index('client_id');assert frame.index.is_unique and len(frame)==len(ids);ranks.append(frame.loc[ids,'prediction'].rank(pct=True).to_numpy());refs.append(dict(version=version,**ref))
+    span=np.ptp(np.stack(ranks),axis=0);confidence=1/(1+(span/.1)**2);coefficient=effective*(1-.75*confidence);base204=pd.read_csv(BASE/'outputs/submission_v204/submission_v204.csv',float_precision='round_trip').set_index('client_id').loc[ids,'target'].to_numpy();expected=base204+confidence*(.25*effective*(np.sum(ranks,axis=0)-3*old));assert np.max(np.abs(expected-baseline))<1e-15;assert np.isfinite(coefficient).all() and (coefficient>=0).all();return dict(ids=ids,score=baseline,monthly_rank=old,monthly_effective_weight=coefficient,coefficient204=effective,confidence=confidence,forecast_sources=refs,feature_sha256=digest(fpath))
