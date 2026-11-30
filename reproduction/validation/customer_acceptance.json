@@ -1,0 +1,167 @@
+{
+  "checks": [
+    {
+      "block": "original_train",
+      "shape": [
+        135493,
+        513
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "original_test",
+      "shape": [
+        58069,
+        513
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v13_peer/peer_features.pkl",
+      "shape": [
+        193562,
+        24
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v17_search/peer_time_features.pkl",
+      "shape": [
+        193562,
+        52
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v20_peer_consumption/features.pkl",
+      "shape": [
+        193562,
+        64
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v21_reading_continuity/features.pkl",
+      "shape": [
+        193562,
+        48
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v28_anomaly_features/features.pkl",
+      "shape": [
+        193562,
+        14
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v29_meter_graph/features.pkl",
+      "shape": [
+        193562,
+        64
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v32_corrected_dates/features.pkl",
+      "shape": [
+        193562,
+        748
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v36_billing_cadence/features.pkl",
+      "shape": [
+        193562,
+        32
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v41_lifecycle_features/features.pkl",
+      "shape": [
+        193562,
+        18
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v46_flat_reading_features/features.pkl",
+      "shape": [
+        193562,
+        28
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v50_meter_reconciliation/features.pkl",
+      "shape": [
+        193562,
+        32
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v88_persistent_usage_features/features.pkl",
+      "shape": [
+        193562,
+        46
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v102_window_client_features/features.pkl",
+      "shape": [
+        193562,
+        226
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v148_monthly_profiles/features.pkl",
+      "shape": [
+        193562,
+        104
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v174_cross_fuel/features.pkl",
+      "shape": [
+        193562,
+        27
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v199_interval_features/features.pkl",
+      "shape": [
+        193562,
+        48
+      ],
+      "differences": [],
+      "exact": true
+    }
+  ],
+  "reference_used_only_for_acceptance": true
+}

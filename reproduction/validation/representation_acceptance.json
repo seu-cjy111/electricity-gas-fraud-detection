@@ -1,0 +1,215 @@
+{
+  "checks": [
+    {
+      "name": "train_base356_legacy",
+      "shape": [
+        135493,
+        356
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "train_RAW207",
+      "shape": [
+        135493,
+        237
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "train_CAT210",
+      "shape": [
+        135493,
+        174
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "train_RECON206",
+      "shape": [
+        135493,
+        158
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "train_tabm222_pool",
+      "shape": [
+        135493,
+        256
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "train_tabm222_heads",
+      "shape": [
+        135493,
+        1024
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "train_tabm244_pool",
+      "shape": [
+        135493,
+        256
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "train_tabm244_heads",
+      "shape": [
+        135493,
+        1024
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_base356_legacy",
+      "shape": [
+        58069,
+        356
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_base356_corrected",
+      "shape": [
+        58069,
+        356
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_RAW207",
+      "shape": [
+        58069,
+        237
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_CAT210",
+      "shape": [
+        58069,
+        174
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_RECON206",
+      "shape": [
+        58069,
+        158
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_tabm222_pool",
+      "shape": [
+        58069,
+        256
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_tabm222_heads",
+      "shape": [
+        58069,
+        1024
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_corrected_tabm222_pool",
+      "shape": [
+        58069,
+        256
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_corrected_tabm222_heads",
+      "shape": [
+        58069,
+        1024
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_tabm244_pool",
+      "shape": [
+        58069,
+        256
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_tabm244_heads",
+      "shape": [
+        58069,
+        1024
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_corrected_tabm244_pool",
+      "shape": [
+        58069,
+        256
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "name": "test_corrected_tabm244_heads",
+      "shape": [
+        58069,
+        1024
+      ],
+      "exact": true,
+      "differing_cells": 0,
+      "maximum_absolute_error": 0.0
+    }
+  ],
+  "reference_used_only_for_acceptance": true
+}

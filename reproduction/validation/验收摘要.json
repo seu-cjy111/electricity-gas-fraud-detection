@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "customer_block_checks": 18,
+  "bill_matrix_checks": 8,
+  "neural_checks": 21,
+  "native_predictions_exact": 63,
+  "final_test_customer_ranks_exact": 58069,
+  "final_fusion_maximum_absolute_difference": 3.3306690738754696e-16,
+  "portable_golden_files_verified": 124,
+  "independent_cold_start": "Original-date train/test513 and corrected-date all193562x748 rebuilt in a separate empty directory from the portable source/assets bundle.",
+  "whole_pipeline_from_existing_fresh_block_builds_completed": true,
+  "independent_empty_directory_whole_pipeline_tested": false,
+  "historical_feature_caches_used_as_build_inputs": false,
+  "original_frozen_models_used": true,
+  "new_model_training": false,
+  "original_public_auc": 0.910101268,
+  "new_online_submission": false,
+  "benchmark_warning": "Full275 has supervised training-set representations; use fold-specific encoders or label-independent features for new independent classifier benchmarks."
+}

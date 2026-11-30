@@ -1,0 +1,16 @@
+{
+  "phase": "baseline",
+  "completed": true,
+  "read_paths": [
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\train\\invoice_train.csv",
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\train\\client_train.csv",
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\outputs\\v6_iteration\\transition_distribution.pkl",
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\test\\client_test.csv",
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\test\\invoice_test.csv"
+  ],
+  "historical_output_reads_allowed": false,
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "numexpr_acceleration": false,
+  "no_training": true
+}

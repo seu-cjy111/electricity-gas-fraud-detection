@@ -1,0 +1,12 @@
+{
+  "pid": 28332,
+  "reads": [
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\outputs\\v32_corrected_dates\\input_view\\outputs\\v32_account_time\\features.pkl",
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\outputs\\v32_corrected_dates\\input_view\\outputs\\v6_iteration\\transition_distribution.pkl",
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\outputs\\v32_corrected_dates\\input_view\\test\\client_test.csv",
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\outputs\\v32_corrected_dates\\input_view\\test\\invoice_test.csv",
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\outputs\\v32_corrected_dates\\input_view\\train\\client_train.csv",
+    "C:\\spyder\\zind\\outputs\\v275_from_raw_frozen\\cold_check\\outputs\\v32_corrected_dates\\input_view\\train\\invoice_train.csv"
+  ],
+  "historical_outputs_allowed": false
+}

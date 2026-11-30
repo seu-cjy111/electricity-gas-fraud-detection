@@ -1,0 +1,6 @@
+# Verified frozen neural inference environment: Python3.11.17
+# PyTorch's CPU distribution may require its matching CPU wheel source.
+numpy==1.25.2
+torch==2.14.1+cpu
+scipy==1.16.3
+typing_extensions

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checked_files": 124,
+  "failed_files": [],
+  "final_rank_exact": true,
+  "uses_only_expected_hashes": true,
+  "historical_feature_arrays_used": false,
+  "stored_forecast_values_used": false
+}

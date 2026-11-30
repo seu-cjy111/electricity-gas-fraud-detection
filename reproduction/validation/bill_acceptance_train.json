@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "role": "train",
+      "group": "bill89",
+      "shape": [
+        1405611,
+        36
+      ],
+      "lookup_exact": true,
+      "exact": true,
+      "differences": {}
+    },
+    {
+      "role": "train",
+      "group": "neighbor98",
+      "shape": [
+        1405611,
+        68
+      ],
+      "lookup_exact": true,
+      "exact": true,
+      "differences": {}
+    },
+    {
+      "role": "train",
+      "group": "window101",
+      "shape": [
+        1405611,
+        76
+      ],
+      "lookup_exact": true,
+      "exact": true,
+      "differences": {}
+    },
+    {
+      "role": "train",
+      "group": "attention157",
+      "shape": [
+        4016681,
+        88
+      ],
+      "lookup_exact": true,
+      "exact": true,
+      "differences": {}
+    }
+  ],
+  "reference_used_only_for_acceptance": true
+}

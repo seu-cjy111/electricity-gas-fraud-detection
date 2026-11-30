@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "block": "original_train",
+      "shape": [
+        135493,
+        513
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "original_test",
+      "shape": [
+        58069,
+        513
+      ],
+      "differences": [],
+      "exact": true
+    },
+    {
+      "block": "v32_corrected_dates/features.pkl",
+      "shape": [
+        193562,
+        748
+      ],
+      "differences": [],
+      "exact": true
+    }
+  ],
+  "reference_used_only_for_acceptance": true
+}
