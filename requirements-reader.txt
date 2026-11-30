@@ -1,0 +1,2 @@
+# Prepared-workbook batch reader; neural packages are not required for reading.
+numpy>=1.25

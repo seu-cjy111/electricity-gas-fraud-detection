@@ -1,0 +1,11 @@
+{
+  "title": "v275 Electricity and Gas Fraud Detection Reproduction Data",
+  "version": "v275-reproduction-1",
+  "date_prepared": "2026-11-30",
+  "authors_to_be_supplied": null,
+  "repository_url_to_be_supplied": null,
+  "data_license_terms_to_be_supplied": null,
+  "code_license_to_be_selected_by_author": null,
+  "original_data_url": "https://zindi.world/competitions/fraud-detection-in-electricity-and-gas-consumption-challenge/data",
+  "scope": "Processed features and frozen supervised representations of an existing competition dataset; not newly collected raw utility measurements."
+}

@@ -1,0 +1,43 @@
+{
+  "version": "v275-reproduction-1",
+  "date_prepared": "2026-11-30",
+  "input_scope": "Exact1636 inputs to v275 leaf-head source tree",
+  "assets": {
+    "feature_dictionary_1636.csv": {
+      "bytes": 695077,
+      "sha256": "464971d1e00f196f8a71b766f29bcbdb0c491c09d7153a908fa1f2a0d3d916fc"
+    },
+    "feature_dictionary_260.csv": {
+      "bytes": 90746,
+      "sha256": "d3ed6f0031dbb168d12209ec136fa30b6a37d7fb23047c9b87aaef3de8b95503"
+    },
+    "v275_engineered_260.csv": {
+      "bytes": 391781306,
+      "sha256": "6ae6e5a6bcad9210595de6b20db898a23e036b99b38de91ffed600b5772130cc"
+    },
+    "v275_frozen_models.zip": {
+      "bytes": 121653465,
+      "sha256": "8b81bc19778a30bb8b3d27390864ff06cf619790eb2bfdfbd6f727c7f7f24b26"
+    },
+    "X.xlsx": {
+      "bytes": 913535588,
+      "sha256": "0284dacf6c514892d35dcff05aed97154e9dd95191c3f73f47f4c0b3a6532145"
+    },
+    "y.csv": {
+      "bytes": 3005250,
+      "sha256": "b1a31ecd336b6355885d7ebc3c736bf0415d32e9c9c9c5a9c732a0536a2c43a7"
+    },
+    "y.xlsx": {
+      "bytes": 1718327,
+      "sha256": "d4474a77ae6d1cff1d2e17d5ef294dfc34528198647a6dd776ed30774e9aa832"
+    }
+  },
+  "rows": 135493,
+  "features": 1636,
+  "true_label_counts": {
+    "normal": 127927,
+    "fraud": 7566
+  },
+  "all_input_values_verified": true,
+  "author_and_license_metadata_pending": true
+}

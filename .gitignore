@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+raw/
+generated/
+data/
+*.log
+*.xlsx.part
+reproduction/bundle/frozen_assets/**/*.pt
+reproduction/bundle/frozen_assets/**/*.cbm
+reproduction/bundle/frozen_assets/**/*.ubj
+reproduction/bundle/frozen_assets/**/*.joblib
+reproduction/bundle/frozen_assets/**/*.txt
