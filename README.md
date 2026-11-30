@@ -4,9 +4,9 @@ This repository provides the exact **1,636 customer-level input coordinates** of
 
 The original data come from the [Zindi Fraud Detection in Electricity and Gas Consumption Challenge](https://zindi.world/competitions/fraud-detection-in-electricity-and-gas-consumption-challenge/data). This release is a processed, model-derived representation of that existing dataset. It is not a newly collected raw utility dataset.
 
-## Download the prepared data
+## Download the dataset after data cleaning and feature engineering
 
-Download these assets from the repository's **Releases** page and place them in `data/`:
+We have performed data preprocessing, including feature engineering and data cleaning. You can download the preprocessed dataset at the link below:   https://github.com/seu-cjy111/electricity-gas-fraud-detection/releases/tag/v275-reproduction-1
 
 | Asset | Contents |
 |---|---|
