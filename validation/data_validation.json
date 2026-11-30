@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "rows": 135493,
+  "input_features": 1636,
+  "checked_feature_values": 221666548,
+  "values_roundtrip_exact_float32": true,
+  "all_ids_and_labels_exact": true,
+  "normal": 127927,
+  "fraud": 7566,
+  "dictionary_fields": 1636,
+  "statistical_coordinates": 260,
+  "supervised_coordinates": 1376,
+  "blank_cells_preserved": true,
+  "standard_excel_reader_sample_passed": true,
+  "no_new_training": true,
+  "scope": "Exact1636 input of the v275 leaf-head source tree; not all57 ensemble stage inputs and not the2646 one-hot leaf encoding.",
+  "files": {
+    "X.xlsx": {
+      "bytes": 913535588,
+      "sha256": "0284dacf6c514892d35dcff05aed97154e9dd95191c3f73f47f4c0b3a6532145"
+    },
+    "y.xlsx": {
+      "bytes": 1718327,
+      "sha256": "d4474a77ae6d1cff1d2e17d5ef294dfc34528198647a6dd776ed30774e9aa832"
+    },
+    "y.csv": {
+      "bytes": 3005250,
+      "sha256": "b1a31ecd336b6355885d7ebc3c736bf0415d32e9c9c9c5a9c732a0536a2c43a7"
+    },
+    "feature_dictionary_1636.csv": {
+      "bytes": 695077,
+      "sha256": "464971d1e00f196f8a71b766f29bcbdb0c491c09d7153a908fa1f2a0d3d916fc"
+    }
+  }
+}
