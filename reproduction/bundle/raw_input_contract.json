@@ -1,0 +1,14 @@
+{
+  "train/client_train.csv": {
+    "sha256": "ba15926524d57058945ddccdd5bd2e1add0e00286c7940d7d8201900f2f126c3"
+  },
+  "train/invoice_train.csv": {
+    "sha256": "03d6b05c74962b04d40e5609644fc14166fc13270923272ac2c3de66399c7743"
+  },
+  "test/client_test.csv": {
+    "sha256": "8e00379178e5d11aa5c9b023753f81c265f1ef13fe8be82febd0ee46ac2b3985"
+  },
+  "test/invoice_test.csv": {
+    "sha256": "8c763f47d3100fbef1327d60a499a4d7d3994ca74dbd9382b5a791032486f91c"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "plan_sha256": "de31d2ba073d62f11a9d97ad335f82310e36831677337653f9ea2d4d738349aa",
+  "models": [
+    {
+      "key": "v161_representation_leaves127",
+      "path": "C:\\spyder\\zind\\outputs\\submission_v161\\v161_representation_leaves127.txt",
+      "model_sha256": "d8e7cce0096d6670cc67e012dd3e53335cbb2231786a2bfc77c2632405e42160",
+      "old_prediction_max_error": 0.0,
+      "forecasts": "C:\\spyder\\zind\\outputs\\submission_v248\\v161_representation_leaves127_forecasts.csv",
+      "forecasts_sha256": "dfcf6f11d111a25ea39b9d93b28301e6aa1b35c09f6763b7c895da4c2f3f1004",
+      "prediction_changed_clients": 28683
+    },
+    {
+      "key": "v148_monthly_lgb",
+      "path": "C:\\spyder\\zind\\outputs\\submission_v148\\v148_monthly_lgb.txt",
+      "model_sha256": "dda2355f381da9dc4b52e75928c9f7964d7053371b7ac0c9336b784de3733462",
+      "old_prediction_max_error": 0.0,
+      "forecasts": "C:\\spyder\\zind\\outputs\\submission_v248\\v148_monthly_lgb_forecasts.csv",
+      "forecasts_sha256": "1fdff8694f7866ac76e1febd4f3f49db9e609af05999bdf81f0590c9925fd142",
+      "prediction_changed_clients": 25210
+    },
+    {
+      "key": "v159_neural_representation_lgb",
+      "path": "C:\\spyder\\zind\\outputs\\submission_v159\\v159_neural_representation_lgb.txt",
+      "model_sha256": "f23f2ac0662afa34f02aa40500891379cf8b3e2a7624559dab47f4e9816264a9",
+      "old_prediction_max_error": 0.0,
+      "forecasts": "C:\\spyder\\zind\\outputs\\submission_v248\\v159_neural_representation_lgb_forecasts.csv",
+      "forecasts_sha256": "c5f974fe68adb707c946966a76d0a793db7b64418286b5c50e464716b6b8e419",
+      "prediction_changed_clients": 21954
+    },
+    {
+      "key": "v142_balanced_leaves63",
+      "path": "C:\\spyder\\zind\\outputs\\submission_v148\\v142_balanced_leaves63.txt",
+      "model_sha256": "77e1de2b8095c449d9a87c8b4ad18a38379e2678f9f72aad6c3e3da81688a879",
+      "old_prediction_max_error": 0.0,
+      "forecasts": "C:\\spyder\\zind\\outputs\\submission_v248\\v142_balanced_leaves63_forecasts.csv",
+      "forecasts_sha256": "2e0db628b5deb2bcc6b752029084e5c235c7f01c0f10dae2bb837604d08b1cff",
+      "prediction_changed_clients": 31874
+    }
+  ],
+  "dynamic_base_configuration_sha256": "2f78546b1ced4ace24046cf505f37b8f6a856fae7c6e92ab249d4f2b603a1e21",
+  "original_component_matrix_sha256": "ddba89f950aac4959976be51d823488bab8a5ad9e1aaa0c45be618ca06cf70ea",
+  "source_metadata_sha256": "56be225c662f68f1ff34fba920601c6400595cd6e4373644b01371fd9670274e",
+  "replay_path": "C:\\spyder\\zind\\outputs\\submission_v248\\forward_replay.csv",
+  "replay_sha256": "e1324e56eeb0900b1ada7bef0f5cabb7c36c64d5f2527e0004f49205cb0210fb"
+}

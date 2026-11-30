@@ -1,0 +1,69 @@
+{
+  "parent": 244,
+  "parent_csv_sha256": "bb3fb76c838d7835d904eebc3b6561cb0384b30ede6d8d64fa9fe5706f515e75",
+  "selection": {
+    "mode": "replace_global226",
+    "weight": 0.25,
+    "scores": [
+      0.9104454378527914,
+      0.9140200753169242
+    ],
+    "gains": [
+      8.13709207401251e-06,
+      9.299533798871439e-07
+    ],
+    "exact_gains": [
+      {
+        "numerator": 315,
+        "denominator": 38711618,
+        "value": 8.13709207401251e-06
+      },
+      {
+        "numerator": 18,
+        "denominator": 19355809,
+        "value": 9.299533798871439e-07
+      }
+    ],
+    "mean_gain": 4.533522726949827e-06,
+    "exact_mean_gain": {
+      "numerator": 351,
+      "denominator": 77423236,
+      "value": 4.533522726949827e-06
+    }
+  },
+  "feature_audit_sha256": "da6dc3b2b45e70237378c1e818d21de5a97c715a169c99eaff19ac90426ae91e",
+  "corrected_input_receipt_sha256": "0822888f71cdab1f37bc21af89dc2079026aa6b779ca69818fd21a5521871d20",
+  "models": {
+    "225": {
+      "path": "C:\\spyder\\zind\\outputs\\submission_v225\\full_readout.txt",
+      "sha256": "ff26d65b6dbc56223fba62e51e3e8dc1f62387c6dd41a702c6129b0db531ddb2",
+      "corrected_forecasts": "C:\\spyder\\zind\\outputs\\submission_v246\\model225_corrected_forecasts.csv",
+      "corrected_forecasts_sha256": "21275ad376e66c8101d3bb380705387f9f5d97a829718bab0c8f773f47a69063"
+    },
+    "226": {
+      "path": "C:\\spyder\\zind\\outputs\\submission_v226\\full_readout.txt",
+      "sha256": "3f25805636aedcc23e6693fb995eb55ffac70abe3401cbe4c11ddf01ce170274",
+      "corrected_forecasts": "C:\\spyder\\zind\\outputs\\submission_v246\\model226_corrected_forecasts.csv",
+      "corrected_forecasts_sha256": "9e3c8a161d9c9bfe597c10f9bc5d26ce845f6133325d4e23cfb08b8b8afb9669"
+    },
+    "244": {
+      "path": "C:\\spyder\\zind\\outputs\\submission_v244\\full_readout.txt",
+      "sha256": "b5ec196362ee5a2f13f588a0dee197f0e4a63cf6573aa4662745349026a4f2d3",
+      "corrected_forecasts": "C:\\spyder\\zind\\outputs\\submission_v246\\model244_corrected_forecasts.csv",
+      "corrected_forecasts_sha256": "2cb5962aa17be2a36ed41349bf084b54d6599422ec65ef53e536ebe140f17319"
+    }
+  },
+  "corrected_components": [
+    225,
+    226,
+    244
+  ],
+  "historical_other_components_not_replayed": true,
+  "training_and_validation_features_bitwise_unchanged": true,
+  "no_training": true,
+  "no_test_labels_used": true,
+  "code": {
+    "make_corrected_candidate_v246.py": "15d1a618cb6609e111201b5539f4444dbabc8abb4c097f30b2b149b4fd0c373a",
+    "corrected_test_tabm_features_v246.py": "9872cc141919317f25d64df5de42ef4d9fe51cb1f6b992437b657f305c75ee79"
+  }
+}

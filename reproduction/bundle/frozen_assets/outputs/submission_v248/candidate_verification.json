@@ -1,0 +1,22 @@
+{
+  "file": "C:\\spyder\\zind\\outputs\\submission_v248\\submission_v248.csv",
+  "sha256": "2dbb3294427dd4428849939ac0ac45cfa7e52fff2440cecf0e225936c2136566",
+  "rows": 58069,
+  "five_fold_mean_auc": 0.9120233915570293,
+  "alternative_auc": 0.9145791839545431,
+  "cv_metrics_inherited_from246": true,
+  "no_new_local_model_gain_claimed": true,
+  "counterfactual_diagnostic_passed": true,
+  "online_gain_unknown": true,
+  "source196_replayed": true,
+  "source_models_unchanged": true,
+  "no_training": true,
+  "corrected_legacy_models": [
+    "v161_representation_leaves127",
+    "v148_monthly_lgb",
+    "v159_neural_representation_lgb",
+    "v142_balanced_leaves63"
+  ],
+  "uploaded_by_agent": false,
+  "elapsed_seconds": 41.2
+}

@@ -1,0 +1,27 @@
+{
+  "file": "C:\\spyder\\zind\\outputs\\submission_v222\\submission_v222.csv",
+  "sha256": "5bdd07456318998c6b05884b356ea3c3fae92ae19aea5dbfb847120fe06f8b57",
+  "rows": 58069,
+  "five_fold_mean_auc": 0.911938934185207,
+  "mean_gain_vs215": 8.563761659869712e-05,
+  "alternative_auc": 0.9143983338541933,
+  "alternative_gain_vs215": 3.8877217686948654e-05,
+  "full_model": {
+    "path": "C:\\spyder\\zind\\outputs\\submission_v222\\full_readout.txt",
+    "sha256": "820796aa16e102ed4d0ae1f6af7c46254500cbc6244e199fa36d57ac81292a98",
+    "rounds": 44,
+    "customer_forecasts": {
+      "path": "C:\\spyder\\zind\\outputs\\submission_v222\\readout_customer_forecasts.csv",
+      "sha256": "418a6bc88cfac03116da1808f0e0bb242aac11950ba16a69d6ba4706444ca051"
+    }
+  },
+  "full_encoder_reused_from219": false,
+  "full_encoder_sha256": "da6fbdeba3167b546981c973820e0f7792347cf80d98c448804bcb3d9dba76c3",
+  "full_feature_manifest_sha256": "002ab184b1657dfd8908bf40bcb73b11c919c14f7fd09dfe3960174ba235930d",
+  "old_submissions_unchanged": true,
+  "no_test_labels": true,
+  "readout_saved_reloaded": true,
+  "independent_new_test": false,
+  "uploaded_by_agent": false,
+  "elapsed_seconds": 538.7
+}

@@ -1,0 +1,27 @@
+{
+  "tag": "full_train",
+  "folder": "C:\\spyder\\zind\\outputs\\submission_v244\\full_neural",
+  "source_folder": "C:\\spyder\\zind\\outputs\\submission_v222\\full_tabm",
+  "source_model": "full.pt",
+  "source_model_sha256": "da6fbdeba3167b546981c973820e0f7792347cf80d98c448804bcb3d9dba76c3",
+  "input_manifest_sha256": "47d0cbeff39884d93dfe8443728927a988ce1c79ac09505b7e76d9f309d2be17",
+  "preprocessing_sha256": "e5cb08ca038067ef0994839699f91c78c00f4ddb59097c6b482ff7dbed9e147a",
+  "weights_sha256": "1baf326a75390779138f371e25a642a76fdfd7072db5bc5972e985fc65617420",
+  "weights_manifest_sha256": "97562f935d7744a0bc4d03042b44a5b40ac5b8040a98079873ce53c7b95a1718",
+  "parameters": {
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "batch_size": 1024,
+    "seed": 243,
+    "average_epochs": [
+      1,
+      2
+    ],
+    "no_query_epoch_selection": true
+  },
+  "source_training_contract_sha256": "cde349299c4a4b6f935565cb5ce826a3aee106e8cc82409582205f44a45c5cdc",
+  "worker_sha256": "e147b12fdd1a9f7f8fc72d07fb839fbc4b76479bfb825f5e6ecb99a80d61506a",
+  "base_worker_sha256": "11c5845babc622b303808a7212d63f1a245b6d7c481915fa596a2ea06d30670b",
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "1.25.2"
+}

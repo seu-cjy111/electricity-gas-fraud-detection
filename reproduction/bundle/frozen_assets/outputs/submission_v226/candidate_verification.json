@@ -1,0 +1,26 @@
+{
+  "file": "C:\\spyder\\zind\\outputs\\submission_v226\\submission_v226.csv",
+  "sha256": "3cbddc86ecdb4825472ea014e40f81031d872a6c056c14040e263e0c7a67d647",
+  "rows": 58069,
+  "five_fold_mean_auc": 0.9120183678303608,
+  "mean_gain_vs225": 3.331227030413041e-05,
+  "alternative_auc": 0.9145761099419818,
+  "alternative_gain_vs225": 4.598102822775323e-05,
+  "full_model": {
+    "path": "C:\\spyder\\zind\\outputs\\submission_v226\\full_readout.txt",
+    "sha256": "3f25805636aedcc23e6693fb995eb55ffac70abe3401cbe4c11ddf01ce170274",
+    "rounds": 24,
+    "customer_forecasts": {
+      "path": "C:\\spyder\\zind\\outputs\\submission_v226\\customer_forecasts.csv",
+      "sha256": "7ad6c47fd70ba27ea9fb2f20a406603b3953a8dbdff33d2df9a8fb7fbb41e9fa"
+    }
+  },
+  "old_submissions_unchanged": true,
+  "neural_encoder_reused": true,
+  "no_neural_training": true,
+  "no_teacher_training": true,
+  "full_tree_saved_reloaded": true,
+  "independent_new_test": false,
+  "uploaded_by_agent": false,
+  "elapsed_seconds": 43.3
+}

@@ -1,0 +1,42 @@
+{
+  "plan": {
+    "recipe": "Dampen only the214 update from204 by1/(1+(max new-view rank-min new-view rank)^2/0.1^2). Fixed10percentile range scale, no sweep.",
+    "new_views": [
+      206,
+      207,
+      210
+    ],
+    "baseline": 204,
+    "parent": 214,
+    "no_training": true,
+    "selection": "Require mean gain vs214>0 and alternate gain vs204>0; all source results already seen, retrospective check.",
+    "code_sha256": "0f539c33c968784018a71e319343999e64bc5be3cfe2b6801eea7c60127e212c",
+    "source_helper_sha256": "4b87dd1815ca2092c7a7f5f22feb17eb97d0d8c992b65999af584b95c1e58f62"
+  },
+  "parent214_sha256": "4d9c2b70c5478f53057c6dba0226b661cf7c495d327c8be41317d5ee7e64c6bb",
+  "baseline204_sha256": "1cfb4e9986eee35616856e9468e7f5310116f1452a11a17753ce59c91029c5e1",
+  "forecasts": [
+    {
+      "version": 206,
+      "forecast": {
+        "path": "C:\\spyder\\zind\\outputs\\submission_v212\\v206_reconstruction_tree_customer_forecasts.csv",
+        "sha256": "e1a0bee8b9dd8bad997cdde8a9ac82211406b6e934a64d53534d3a7871f236de"
+      }
+    },
+    {
+      "version": 207,
+      "forecast": {
+        "path": "C:\\spyder\\zind\\outputs\\submission_v207\\v207_attention_raw_tree_customer_forecasts.csv",
+        "sha256": "c3370c89c38cf88a8bd59b8f8768d093a99290ddb7971f249046eeb0305f9a55"
+      }
+    },
+    {
+      "version": 210,
+      "forecast": {
+        "path": "C:\\spyder\\zind\\outputs\\submission_v210\\v210_attention_category_tree_customer_forecasts.csv",
+        "sha256": "98db48611610d66dfca3aecd60aab7c94ab4560a4c517e86e73d7a3c79a8a9ba"
+      }
+    }
+  ],
+  "report_sha256": "0d13a3cfa04913afd9c4e757dda389b3b1f013f2e4fbbe8bc080fbfcbed27795"
+}

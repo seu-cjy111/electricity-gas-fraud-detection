@@ -1,0 +1,16 @@
+{
+  "file": "C:\\spyder\\zind\\outputs\\submission_v246\\submission_v246.csv",
+  "sha256": "1784dd33dc63410648a4d41f88f0736da695f7b6c65bdd758bcb1e40a2233df6",
+  "rows": 58069,
+  "five_fold_mean_auc": 0.9120233915570293,
+  "mean_gain_vs226": 5.023726668456135e-06,
+  "alternative_auc": 0.9145791839545431,
+  "alternative_gain_vs226": 3.074012561293615e-06,
+  "cv_metrics_inherited_from244_with_unchanged_train_features": true,
+  "test_feature_fix_gain_not_measurable_without_test_labels": true,
+  "no_new_fraud_auc_claimed": true,
+  "no_training": true,
+  "original_caches_and_models_unchanged": true,
+  "uploaded_by_agent": false,
+  "elapsed_seconds": 37.0
+}

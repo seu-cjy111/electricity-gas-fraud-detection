@@ -1,0 +1,19 @@
+{
+  "version": "v275_frozen_legacy_preprocessing_1",
+  "corrected_view_electricity_code_tariff": "For this historical view: valid_share=0 preserving no-observation NaN; valid_points=0; remaining14 fields=NaN.",
+  "corrected_view_legacy_test_zero_aliases": [
+    "DATE_v32_corrected_date_0050",
+    "DATE_v32_corrected_date_0104",
+    "DATE_v32_corrected_date_0158",
+    "DATE_v32_corrected_date_0498"
+  ],
+  "corrected_view_legacy_test_rule": "Replace finite values of four aliases by +0 only for legacy model view; corrected225/226/244 and four248 models receive fresh canonical overrides.",
+  "original_view_train_constant_entropy": {
+    "column": "ELEC_v5_code_code_entropy",
+    "finite_value": -0.0
+  },
+  "reason": "Preserve explicit historical constant-column behavior while disabling unreliable NumExpr2.14.1 in reconstruction.",
+  "no_per_client_values": true,
+  "public_issue": "https://github.com/pandas-dev/pandas/issues/65408",
+  "legacy_mixed_precision_rule": "v5 reading_delta_vs_consumption uses explicit float32 division for fuel subsets exceeding1000000 records; otherwise float64. This reproduces the original accelerator dtype deterministically."
+}

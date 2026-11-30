@@ -1,0 +1,16 @@
+{
+  "file": "C:\\spyder\\zind\\outputs\\submission_v215\\submission_v215.csv",
+  "sha256": "61cf4c5d6df32995f5025679c9962be71ef182552f741f55b0f70a8c71179eea",
+  "rows": 58069,
+  "five_fold_mean_auc": 0.9118532965686083,
+  "mean_gain_vs204": 2.7420563005420284e-05,
+  "mean_gain_vs214": 1.979899953719055e-06,
+  "alternative_auc": 0.9143594566365065,
+  "alternative_gain_vs204": 3.6810654620467176e-05,
+  "max_independent_formula_difference": 1.1102230246251565e-16,
+  "unchanged_score_clients": 40269,
+  "new_models_trained": 0,
+  "post_confirmation_analysis": true,
+  "independent_new_test": false,
+  "uploaded_by_agent": false
+}

@@ -1,0 +1,41 @@
+{
+  "file": "C:\\spyder\\zind\\outputs\\submission_v204\\submission_v204.csv",
+  "sha256": "1cfb4e9986eee35616856e9468e7f5310116f1452a11a17753ce59c91029c5e1",
+  "rows": 58069,
+  "enabled_clients": 17803,
+  "source200_unchanged": true,
+  "new_full_student": {
+    "path": "C:\\spyder\\zind\\outputs\\submission_v204\\hard_negative_full.txt",
+    "sha256": "c3bfb67bb6b848d1f850b56d1f560f66e36b66dcecb0757fa0355cfaed87bde5",
+    "rounds": 237
+  },
+  "new_full_teachers": [
+    {
+      "model": "C:\\spyder\\zind\\outputs\\v204_hard_weights\\full_train\\teacher_1.txt",
+      "model_sha256": "5c1d1f19c3d59f2f60e38dd60d3a4b188a78784cb840692fb5212c09883f17bc",
+      "prediction": "C:\\spyder\\zind\\outputs\\v204_hard_weights\\full_train\\teacher_1.csv",
+      "prediction_sha256": "f12cb5d67aa4a8710cc9faf2ab8e1157adeb475e73f2cc8fb4b8cd4a60f538f4"
+    },
+    {
+      "model": "C:\\spyder\\zind\\outputs\\v204_hard_weights\\full_train\\teacher_2.txt",
+      "model_sha256": "38e773e1163319985e3fc01c42c7853334985a8c57130c1513f018b060908f76",
+      "prediction": "C:\\spyder\\zind\\outputs\\v204_hard_weights\\full_train\\teacher_2.csv",
+      "prediction_sha256": "47926aa70f590a36b4b349aa69ed15fffe010e90d68835f1042e0aab454e6dc4"
+    }
+  ],
+  "full_training_weights_manifest_sha256": "97562f935d7744a0bc4d03042b44a5b40ac5b8040a98079873ce53c7b95a1718",
+  "full_forecast": {
+    "path": "C:\\spyder\\zind\\outputs\\submission_v204\\hard_negative_customer_forecasts.csv",
+    "sha256": "af7a6f1e5cb493e9db98510eecc40bdce242ffdabe1b4ccd3c4f354ff6070f24"
+  },
+  "new_model_save_reload_replayed": true,
+  "old_artifacts_unchanged": true,
+  "no_neural_retraining": true,
+  "five_fold_mean_auc": 0.9118258760056029,
+  "mean_gain_vs200": 1.3894020978777454e-05,
+  "alternative_auc": 0.9143226459818861,
+  "alternative_gain_vs200": 4.740179033613234e-05,
+  "elapsed_seconds": 142.1,
+  "independent_new_test": false,
+  "uploaded_by_agent": false
+}

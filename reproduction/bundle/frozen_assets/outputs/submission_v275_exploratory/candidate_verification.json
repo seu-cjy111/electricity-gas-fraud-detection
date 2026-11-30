@@ -1,0 +1,17 @@
+{
+  "file": "C:\\spyder\\zind\\outputs\\submission_v275_exploratory\\submission_v275_exploratory.csv",
+  "sha256": "3bba3deb0aeadffdaa278a5c3cd5a7f7c51f08529a91514c365291cd7d73134e",
+  "rows": 58069,
+  "status": "exploratory_only_not_promoted",
+  "five_fold_mean_auc": 0.9121221887542017,
+  "five_fold_mean_gain": 9.87971971726373e-05,
+  "alternative_auc": 0.914527313221576,
+  "alternative_gain": -5.187073296703847e-05,
+  "original_validation_passed": false,
+  "full_head_sha256": "6807fff07a9d1da0e987b370dcb52038b0a366d618dcdbdf7255d0a75bef93c9",
+  "forecasts_sha256": "76e3f47304bdc6db7a6c92d8c1e44494f1a8d4c92d7ac7f0f0f38366a678d00b",
+  "online_gain_unknown": true,
+  "uploaded_by_agent": false,
+  "best_online_pointer_unchanged": true,
+  "elapsed_seconds": 38.9
+}

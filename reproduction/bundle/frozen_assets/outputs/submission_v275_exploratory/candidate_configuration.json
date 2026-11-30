@@ -1,0 +1,53 @@
+{
+  "version": 275,
+  "status": "exploratory_only_not_promoted",
+  "baseline": 248,
+  "baseline_sha256": "2dbb3294427dd4428849939ac0ac45cfa7e52fff2440cecf0e225936c2136566",
+  "selected": {
+    "reference_C": 0.1,
+    "mode": "replace_global244_mix",
+    "weight": 1.0,
+    "scores": [
+      0.9107886423140464,
+      0.9140961506698067
+    ],
+    "gains": [
+      0.0003432044612550165,
+      7.607535288243442e-05
+    ],
+    "exact_gains": [
+      {
+        "numerator": 6643,
+        "denominator": 19355809,
+        "value": 0.0003432044612550165
+      },
+      {
+        "numerator": 2945,
+        "denominator": 38711618,
+        "value": 7.607535288243442e-05
+      }
+    ],
+    "mean_gain": 0.00020963990706872546,
+    "exact_mean_gain": {
+      "numerator": 16231,
+      "denominator": 77423236,
+      "value": 0.00020963990706872546
+    }
+  },
+  "reference_C": 0.1,
+  "actual_C": 0.0073804550788601625,
+  "source_model": "C:\\spyder\\zind\\outputs\\submission_v244\\full_readout.txt",
+  "source_model_sha256": "b5ec196362ee5a2f13f588a0dee197f0e4a63cf6573aa4662745349026a4f2d3",
+  "training_ids_sha256": "d69455df39c59e211b1fe583d6447a49ce686d58722b75b568c9ac14559fe60d",
+  "test_ids_sha256": "262ffc372fcb28481a66c18d3b8e727ad24f4f2d0feef60e32cc98d92856b44a",
+  "report_sha256": "0bc3935c2677b5f2f56bfc12316c7a319c1e04b6b463b5f2715cf5f3216f32ae",
+  "independent_check_sha256": "e9d9f29dc5703b7d19752629e1537c13935547274baeb8130001d9e770ee8587",
+  "paired_bootstrap_sha256": "3aab80c721aa4a32777d42d155c050b6118ed62132f02d484ee2ed7ef889cf35",
+  "original_validation_passed": false,
+  "failed_alternative_gain": -5.187073296703847e-05,
+  "code": {
+    "export_leaf_head_v275.py": "6546b6bf0e5df2ae81d652d1bee23b5139b2e51f0c0760a34d01b3b9d1b1e74b",
+    "export_ranking_tail_v269.py": "77f61cf0f33c43b587f37dcb11cb1b05fb157d51eb4568708dd6a18a4875cab1",
+    "verified_cached_weights_v225.py": "a559efcd6e2ef33351e1b7e6b26aa9b110119240ac707723d029760ebfa2ca31"
+  }
+}

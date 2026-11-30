@@ -1,0 +1,185 @@
+{
+  "train": {
+    "invoice_rows": 4476749,
+    "clients": 135493,
+    "changed_date_rows": 1820980,
+    "positive_reading_rows": 3994772,
+    "exact_reading_chain_pairs": 3483158,
+    "gap_checks": {
+      "all": {
+        "original": {
+          "pairs": 3483158,
+          "nonpositive_gap_share": 0.15663486985086522,
+          "median_absolute_error_days": 29.5,
+          "mean_absolute_error_days": 88.94303131103516,
+          "within30days_share": 0.5028629192244509,
+          "within60days_share": 0.5765601215908093,
+          "error_p90_days": 263.25
+        },
+        "alternative": {
+          "pairs": 3483158,
+          "nonpositive_gap_share": 0.0,
+          "median_absolute_error_days": 3.5,
+          "mean_absolute_error_days": 7.608211994171143,
+          "within30days_share": 0.9764638870817803,
+          "within60days_share": 0.98274209783191,
+          "error_p90_days": 8.75
+        }
+      },
+      "ELEC": {
+        "original": {
+          "pairs": 2491411,
+          "nonpositive_gap_share": 0.1553734008559808,
+          "median_absolute_error_days": 29.4375,
+          "mean_absolute_error_days": 88.13429260253906,
+          "within30days_share": 0.5073032911872027,
+          "within60days_share": 0.5803927974950741,
+          "error_p90_days": 262.75
+        },
+        "alternative": {
+          "pairs": 2491411,
+          "nonpositive_gap_share": 0.0,
+          "median_absolute_error_days": 3.25,
+          "mean_absolute_error_days": 7.264117240905762,
+          "within30days_share": 0.9777624005031686,
+          "within60days_share": 0.9843827453599586,
+          "error_p90_days": 8.75
+        }
+      },
+      "GAZ": {
+        "original": {
+          "pairs": 991747,
+          "nonpositive_gap_share": 0.15980386126703686,
+          "median_absolute_error_days": 33.75,
+          "mean_absolute_error_days": 90.97470092773438,
+          "within30days_share": 0.4917080666742627,
+          "within60days_share": 0.5669318888789177,
+          "error_p90_days": 265.25
+        },
+        "alternative": {
+          "pairs": 991747,
+          "nonpositive_gap_share": 0.0,
+          "median_absolute_error_days": 3.75,
+          "mean_absolute_error_days": 8.472624778747559,
+          "within30days_share": 0.9732018347421267,
+          "within60days_share": 0.97862055544408,
+          "error_p90_days": 9.25
+        }
+      }
+    },
+    "date_order_continuity": {
+      "original": {
+        "pairs": 3768506,
+        "matches": 2244449,
+        "old_equals_previous_new_share": 0.5955805828622802
+      },
+      "alternative": {
+        "pairs": 3768776,
+        "matches": 3493310,
+        "old_equals_previous_new_share": 0.92690836494395
+      }
+    },
+    "clients_with_pre_creation_invoice": {
+      "original": 8748,
+      "alternative": 0
+    },
+    "input": {
+      "size": 344347830,
+      "mtime_ns": 1568826492000000000
+    }
+  },
+  "test": {
+    "invoice_rows": 1939730,
+    "clients": 58069,
+    "changed_date_rows": 790756,
+    "positive_reading_rows": 1731727,
+    "exact_reading_chain_pairs": 1510276,
+    "gap_checks": {
+      "all": {
+        "original": {
+          "pairs": 1510276,
+          "nonpositive_gap_share": 0.15720835132121547,
+          "median_absolute_error_days": 29.5625,
+          "mean_absolute_error_days": 88.86683654785156,
+          "within30days_share": 0.5026809669226022,
+          "within60days_share": 0.5766773755260628,
+          "error_p90_days": 263.5
+        },
+        "alternative": {
+          "pairs": 1510276,
+          "nonpositive_gap_share": 0.0,
+          "median_absolute_error_days": 3.5,
+          "mean_absolute_error_days": 7.590682029724121,
+          "within30days_share": 0.9765115780162037,
+          "within60days_share": 0.9828011568746375,
+          "error_p90_days": 8.75
+        }
+      },
+      "ELEC": {
+        "original": {
+          "pairs": 1081352,
+          "nonpositive_gap_share": 0.15572450044018968,
+          "median_absolute_error_days": 29.4375,
+          "mean_absolute_error_days": 88.01864624023438,
+          "within30days_share": 0.5075322374213023,
+          "within60days_share": 0.5807156226649601,
+          "error_p90_days": 262.75
+        },
+        "alternative": {
+          "pairs": 1081352,
+          "nonpositive_gap_share": 0.0,
+          "median_absolute_error_days": 3.25,
+          "mean_absolute_error_days": 7.230433940887451,
+          "within30days_share": 0.9777879913293729,
+          "within60days_share": 0.9844685171895923,
+          "error_p90_days": 8.75
+        }
+      },
+      "GAZ": {
+        "original": {
+          "pairs": 428924,
+          "nonpositive_gap_share": 0.16094925907619997,
+          "median_absolute_error_days": 34.25,
+          "mean_absolute_error_days": 91.0052261352539,
+          "within30days_share": 0.49045052270332273,
+          "within60days_share": 0.5664966287733958,
+          "error_p90_days": 265.25
+        },
+        "alternative": {
+          "pairs": 428924,
+          "nonpositive_gap_share": 0.0,
+          "median_absolute_error_days": 3.75,
+          "mean_absolute_error_days": 8.498897552490234,
+          "within30days_share": 0.9732936371012114,
+          "within60days_share": 0.978597607035279,
+          "error_p90_days": 9.25
+        }
+      }
+    },
+    "date_order_continuity": {
+      "original": {
+        "pairs": 1634433,
+        "matches": 971602,
+        "old_equals_previous_new_share": 0.594458139305802
+      },
+      "alternative": {
+        "pairs": 1634539,
+        "matches": 1515461,
+        "old_equals_previous_new_share": 0.9271488780628666
+      }
+    },
+    "clients_with_pre_creation_invoice": {
+      "original": 3677,
+      "alternative": 1
+    },
+    "input": {
+      "size": 146577388,
+      "mtime_ns": 1568826525000000000
+    }
+  },
+  "target_labels_read": false,
+  "raw_files_modified": false,
+  "source_sha256": "4afe216439a3bd7e7a86278f48c9d9a99c5d4ae05819896643698569b7fee27f",
+  "date_rule": "交换原ISO日期中日<=12且月日不相等的月、日；其他日期原样保留",
+  "note": "这些是无标签一致性证据。日期解释仍需通过相同客户划分的AUC对照验证，不直接视为欺诈证据。"
+}

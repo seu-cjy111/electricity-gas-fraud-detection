@@ -1,0 +1,31 @@
+{
+  "folder": "C:\\spyder\\zind\\outputs\\submission_v222\\full_tabm",
+  "tag": "full",
+  "validation_round": 222,
+  "epochs": 12,
+  "epochs_by_fold": [
+    7,
+    12,
+    12,
+    9,
+    16
+  ],
+  "report_sha256": "d26d311f6331518276707119f3d0b97af981f1122e5b312136da95afe9500ed8",
+  "selection_sha256": "665e9afa75c59927fa26be78e592c29cff270f4e703ecb75eb049e3a01bb246f",
+  "input_manifest_sha256": "47d0cbeff39884d93dfe8443728927a988ce1c79ac09505b7e76d9f309d2be17",
+  "k": 8,
+  "hidden": 128,
+  "blocks": 2,
+  "dropout": 0.1,
+  "embedding_dim": 4,
+  "learning_rate": 0.002,
+  "weight_decay": 0.0003,
+  "positive_weight": 4.0,
+  "batch_size": 1024,
+  "maximum_epochs": 32,
+  "patience": 6,
+  "threads": 4,
+  "seed": 219,
+  "full_worker_sha256": "2cd9c006183b24bd93ffece2ecd54f0b26be184a687779533b9b7262be8878ed",
+  "cv_worker_sha256": "11c5845babc622b303808a7212d63f1a245b6d7c481915fa596a2ea06d30670b"
+}
