@@ -1,0 +1,114 @@
+"""Full customer-bag training with an explicit, replayable training intercept."""
+from pathlib import Path
+import gc
+import json
+import shutil
+import numpy as np
+import pandas as pd
+import scipy
+from bill_level_features_v89 import BASE,load,CATEGORICAL,digest
+from multiple_instance_objective_v90 import CustomerBagObjective,risk,NAME
+from full_model_cache import find_model
+from v10_search_common import data
+
+
+def read(path):
+    return json.loads((BASE/path).read_text(encoding='utf-8'))
+
+
+def intercept(labels):
+    prior=float(np.asarray(labels,dtype='float64').mean())
+    assert 0<prior<1
+    return float(np.log(prior/(1-prior)))
+
+
+def signature(parameters):
+    assert parameters['objective']==NAME
+    return dict(version='customer_logmeanexp_bag_v90',native_parameters=parameters,
+        train_manifest=read('outputs/v89_bill_inputs/train_manifest.json'),
+        test_manifest=read('outputs/v89_bill_inputs/test_manifest.json'),
+        feature_code_sha256=digest(BASE/'bill_level_features_v89.py'),
+        objective_code_sha256=digest(BASE/'multiple_instance_objective_v90.py'),
+        full_runtime_sha256=digest(Path(__file__)),scipy_version=scipy.__version__,
+        probe_source_sha256=digest(BASE/'probe_multiple_instance_v90.py'),
+        transform='sigmoid(logmeanexp(raw invoice margins)+logit(training customer fraud prior))',
+        loss='One logistic loss per customer; no additional invoice sample weights')
+
+
+def validated(spec):
+    sig=spec['bag_level_signature']
+    assert sig==signature(spec['parameters'])
+    assert spec['kind']=='lightgbm' and spec['categorical']==CATEGORICAL
+    assert spec['columns']==sig['train_manifest']['columns']==sig['test_manifest']['columns']
+    return sig
+
+
+def fit_model(features,client,labels,parameters,rounds,path,categorical):
+    labels=np.asarray(labels,dtype='float64')
+    base=intercept(labels)
+    actual=parameters.copy()
+    actual['objective']=CustomerBagObjective(client,labels,base)
+    dataset=data.v2.lgb.Dataset(features,label=labels[client],categorical_feature=categorical)
+    model=data.v2.lgb.train(actual,dataset,num_boost_round=int(rounds))
+    assert model.current_iteration()==rounds and model.feature_name()==features.columns.tolist()
+    temporary=Path(str(path)+'.tmp.txt')
+    model.save_model(str(temporary))
+    temporary.replace(path)
+    return model,base
+
+
+def component(key,spec,rounds,weight,out,inputs,versions,y,train_index,test_index):
+    sig=validated(spec)
+    training,testing=load('train'),load('test')
+    assert training['client_index'].equals(train_index) and testing['client_index'].equals(test_index)
+    assert pd.Index(y.index).equals(train_index)
+    base=intercept(y.to_numpy())
+    columns=spec['columns']
+    path=out/f'{key}.txt'
+    reuse_path=out/f'{key}_reuse_source.json'
+    cached=read(reuse_path) if reuse_path.exists() else None
+    if not path.exists():
+        cached=find_model(spec,rounds,inputs,versions,exclude=out)
+        if cached is not None:
+            shutil.copyfile(cached['path'],path)
+            reuse_path.write_text(json.dumps(cached,indent=2),encoding='utf-8')
+    if path.exists():
+        model=data.v2.lgb.Booster(model_file=str(path))
+    else:
+        print(f'全量训练客户分组模型 {key}：{len(training["features"]):,} 张账单，{rounds} 轮',flush=True)
+        model,base=fit_model(training['features'][columns],training['cid'],y.to_numpy(),
+                              spec['parameters'],rounds,path,spec['categorical'])
+    assert model.current_iteration()==rounds and model.feature_name()==columns
+    raw=model.predict(testing['features'][columns],num_iteration=rounds,raw_score=True)
+    prediction=risk(raw,testing['cid'],len(test_index),base)
+    raw_path=out/f'{key}_test_bills.npz'
+    temporary=Path(str(raw_path)+'.tmp')
+    with temporary.open('wb') as f:
+        np.savez_compressed(f,raw_margin=raw,cid=testing['cid'],slot=testing['slot'])
+    temporary.replace(raw_path)
+    metadata=dict(kind='lightgbm',columns=len(columns),rounds=int(rounds),weight=weight,
+        path=str(path),sha256=digest(path),reused_from_v7=False,reuse_source=cached,
+        bag_level_signature=sig,bag_base_margin=base,bill_categorical_features=spec['categorical'],
+        bill_forecasts=dict(path=str(raw_path),sha256=digest(raw_path),rows=len(raw)))
+    del model,training,testing
+    gc.collect()
+    return prediction,metadata
+
+
+def verify_component(spec,metadata,components):
+    sig=validated(spec)
+    assert metadata['bag_level_signature']==sig
+    labels=pd.read_csv(BASE/'train/client_train.csv',usecols=['target']).target.to_numpy()
+    assert metadata['bag_base_margin']==intercept(labels)
+    for split in ['train','test']:
+        assert digest(BASE/f'outputs/v89_bill_inputs/{split}.pkl')==sig[f'{split}_manifest']['cache_sha256']
+    testing=pd.read_pickle(BASE/'outputs/v89_bill_inputs/test.pkl')
+    raw=metadata['bill_forecasts']
+    path=Path(raw['path']).resolve()
+    assert path.is_relative_to(BASE.resolve()) and digest(path)==raw['sha256']
+    with np.load(path,allow_pickle=False) as saved:
+        assert np.array_equal(saved['cid'],testing['cid']) and np.array_equal(saved['slot'],testing['slot'])
+        assert len(saved['raw_margin'])==raw['rows']==len(testing['features'])
+        predicted=risk(saved['raw_margin'],saved['cid'],len(testing['client_index']),metadata['bag_base_margin'])
+    expected=pd.Series(predicted,index=testing['client_index']).loc[components.index]
+    assert np.allclose(expected.to_numpy(),components.to_numpy(),rtol=0,atol=1e-12)
